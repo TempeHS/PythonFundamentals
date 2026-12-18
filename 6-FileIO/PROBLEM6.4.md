@@ -1,4 +1,4 @@
-[Home](../README.md) | [Lecture 6](6-FileIO.md) | [Problem 6.1](PROBLEM6.1.md) | [Problem 6.2](PROBLEM4.2.md) | [Problem 6.3](PROBLEM4.3.md) | Problem 6.4
+[Home](../README.md) | [Lecture 6](6-FileIO.md) | [Problem 6.1](PROBLEM6.1.md) | [Problem 6.2](PROBLEM6.2.md) | [Problem 6.3](PROBLEM6.3.md) | Problem 6.4
 
 # CS50 P-Shirt
 <img src="images/took.png" />

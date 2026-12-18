@@ -19,12 +19,12 @@ Watch the [Unit Tests](https://schoolsnsw.sharepoint.com/:v:/r/sites/TempeHS-Sof
 
 ## Notes
 
-1. [Unit Tests](unit-tests)
-2. [assert](assert)
-3. [pytest](pytest)
-4. [Testing Strings](testing-strings)
-5. [Organizing Tests into Folders](organizing-tests-into-folders)
-6. [Summing Up](summing-up)
+1. [Unit Tests](#unit-tests)
+2. [assert](#assert)
+3. [pytest](#pytest)
+4. [Testing Strings](#testing-strings)
+5. [Organizing Tests into Folders](#organizing-tests-into-folders)
+6. [Summing Up](#summing-up)
 
 ---
 

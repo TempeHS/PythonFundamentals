@@ -18,8 +18,8 @@ Watch the [Libraries](https://schoolsnsw.sharepoint.com/:v:/r/sites/TempeHS-Soft
 2. [Problem 4.2 - Frank, Ian and Glen’s Letters](PROBLEM4.2.md)
 3. [Problem 4.3 - Adieu, Adieu](PROBLEM4.3.md)
 4. [Problem 4.4 - Guessing Game](PROBLEM4.4.md)
-5. [Problem 4.5 - Little Professor](PROBLEM04.5.md)
-6. [Problem 4.6 - Bitcoin Price Index](PROBLEM04.6.md)
+5. [Problem 4.5 - Little Professor](PROBLEM4.5.md)
+6. [Problem 4.6 - Bitcoin Price Index](PROBLEM4.6.md)
 
 ## Notes
 
